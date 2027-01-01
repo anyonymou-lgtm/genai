@@ -1,0 +1,19 @@
+Codomax is an online learning platform that helps students build and showcase technical projects in a portfolio.
+
+The Generative AI Application project requires:
+- Integration of an LLM API.
+- Prompt engineering with version-controlled system prompts.
+- Retrieval-Augmented Generation (RAG) from an external knowledge base.
+- Tools and Agents using function calling.
+- A GitHub repository with documentation and an architecture diagram.
+- A live deployed working website.
+
+Hugging Face Spaces is a free hosting platform that supports Streamlit and Gradio applications. It deploys automatically from a GitHub repository, installs packages from requirements.txt, and reads secrets from the repository settings.
+
+Streamlit is a Python framework for building interactive web applications, especially for data science and AI demos. A Streamlit app is started with the command: streamlit run app.py.
+
+Retrieval-Augmented Generation (RAG) is a technique that retrieves relevant information from an external knowledge base and injects it into the LLM prompt, improving accuracy and grounding answers in real data.
+
+Function calling, also called tool use, allows an LLM to request that the application run a function and return the result. This enables agents to perform actions such as calculations, database lookups, or web searches.
+
+An agent is a loop in which the LLM decides which tools to call, receives the results, and decides whether to call more tools or produce a final answer.
